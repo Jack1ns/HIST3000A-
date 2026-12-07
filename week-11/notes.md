@@ -20,3 +20,9 @@ github.com/username and then username.github.io is the website
 You have your repository to turn it into something that looks nice you use Jekyll 
 
 
+
+<img width="332" height="109" alt="image" src="https://github.com/user-attachments/assets/e6cb069d-4b56-4fe9-ac1b-c2e8aea70f19" />
+
+
+The underscore says for jakyll to use that file as a display thing or smt wont show up bit will style stuff
+
