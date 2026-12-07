@@ -8,5 +8,15 @@ having to pay to make your own article open source is crazy
 <img width="455" height="274" alt="image" src="https://github.com/user-attachments/assets/a7db868a-c370-41c3-be61-8c95068ee38c" />
 
 wow the Canadian Food Guide was researched on indigenous children! 
-the data in there was learnt and tested on indigeneous children 
+The data in there was learnt and tested on Indigenous children 
+
+how he uses github - he uses it to hold all of his websites info and code.
+
+github.com/username and then username.github.io is the website 
+<img width="477" height="298" alt="image" src="https://github.com/user-attachments/assets/9effc781-1fa1-4b43-af87-bba206086c1c" />
+<img width="479" height="331" alt="image" src="https://github.com/user-attachments/assets/151f3978-b5c4-433c-a13e-d78e3f331cfd" />
+
+
+You have your repository to turn it into something that looks nice you use Jekyll 
+
 
